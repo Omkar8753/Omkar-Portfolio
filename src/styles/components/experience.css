@@ -1,0 +1,25 @@
+.timeline { position: relative; display: grid; gap: 1.5rem; padding-left: 1.5rem; }
+.timeline::before { content: ''; position: absolute; left: 5px; top: 8px; bottom: 8px; width: 2px; background: linear-gradient(var(--accent), transparent); }
+.timeline__item { position: relative; }
+.timeline__dot { position: absolute; left: -1.5rem; top: 1.4rem; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px rgb(var(--accent-rgb) / 0.2); }
+.experience-card { gap: 1rem; transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s; }
+.experience-card:hover { border-color: rgb(var(--accent-rgb) / 0.45); box-shadow: 0 14px 40px rgb(0 0 0 / 0.12); transform: translateY(-2px); }
+.experience-card .card__head { align-items: flex-start; }
+.experience-card .card__title { margin-bottom: 0.25rem; }
+.experience-card .card__org { line-height: 1.5; }
+.experience-card .card__meta { margin-top: -0.15rem; }
+.experience-card__responsibilities,
+.experience-card__skills { border-top: 1px solid var(--border); padding-top: 0.85rem; }
+.experience-card__responsibilities .bullets { gap: 0.55rem; }
+.experience-card__responsibilities .bullets li { line-height: 1.55; }
+.experience-card__skills .badges { gap: 0.5rem; }
+.experience-card__skills .badges li { transition: border-color 0.2s, background 0.2s; }
+.experience-card__skills .badges li:hover { border-color: rgb(var(--accent-rgb) / 0.5); background: rgb(var(--accent-rgb) / 0.16); }
+
+@media (max-width: 640px) {
+  .timeline { padding-left: 1.15rem; }
+  .timeline__dot { left: -1.15rem; }
+  .experience-card .card__head { display: grid; }
+  .experience-card .card__date { margin-top: 0.15rem; }
+  .experience-card__responsibilities .bullets { gap: 0.65rem; }
+}

@@ -1,0 +1,18 @@
+.about { display: grid; gap: 2rem; }
+.about__photo { margin: 0; width: min(100%, 240px); aspect-ratio: 5 / 6; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--border-strong); }
+.about__photo img { width: 100%; height: 100%; object-fit: cover; }
+.about__text { display: grid; gap: 1.25rem; align-content: start; color: var(--muted); }
+.about__text > p { max-width: 62ch; }
+.about__facts { display: grid; gap: 0.6rem; color: var(--text); }
+.about__facts li { display: flex; align-items: flex-start; gap: 0.6rem; }
+.about__facts svg { color: var(--accent-text); flex: none; margin-top: 0.3em; }
+.about__lists { display: grid; gap: 1.25rem; }
+.about__text .btn { justify-self: start; }
+.stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.9rem; }
+.stat {
+  display: grid; gap: 0.2rem; padding: 1.1rem; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); transition: border-color 0.2s, box-shadow 0.2s;
+}
+.stat:hover { border-color: rgb(var(--accent-rgb) / 0.5); box-shadow: var(--glow); }
+.stat__value { font-size: clamp(1.5rem, 1.2rem + 1.5vw, 2.2rem); font-weight: 800; color: var(--accent-text); line-height: 1.1; }
+.stat__label { color: var(--muted); font-size: var(--fs-sm); }

@@ -1,0 +1,11 @@
+.back-to-top {
+  position: fixed; right: 1rem; bottom: 1rem; z-index: 120; width: 46px; height: 46px; display: grid; place-items: center;
+  border-radius: 50%; border: 1px solid rgb(var(--accent-rgb) / 0.5); background: var(--accent); color: var(--on-accent);
+  box-shadow: var(--glow); opacity: 0; visibility: hidden; transform: translateY(10px); transition: opacity 0.25s, transform 0.25s, visibility 0.25s;
+}
+.back-to-top.is-visible { opacity: 1; visibility: visible; transform: none; }
+.back-to-top svg { width: 20px; height: 20px; }
+
+.notfound { min-height: 100dvh; display: grid; place-content: center; justify-items: center; gap: 1rem; padding: 2rem var(--gutter); text-align: center; }
+.notfound__code { font-size: clamp(4rem, 3rem + 8vw, 8rem); font-weight: 800; color: var(--accent-text); line-height: 1; }
+.notfound p:not(.notfound__code) { color: var(--muted); }

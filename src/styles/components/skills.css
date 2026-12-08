@@ -1,0 +1,12 @@
+.skill-group + .skill-group { margin-top: 2rem; }
+.skill-group__title { font-size: var(--fs-base); font-weight: 700; color: var(--muted); margin-bottom: 0.9rem; }
+.skill-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 140px), 1fr)); gap: 0.8rem; }
+.skill-card {
+  display: flex; align-items: center; gap: 0.7rem; padding: 0.7rem 0.8rem; min-width: 0;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+  transition: transform 0.2s var(--ease), border-color 0.2s, box-shadow 0.2s;
+}
+.skill-card:hover, .skill-card:focus-visible { transform: translateY(-3px); border-color: var(--accent); box-shadow: var(--glow); }
+.skill-card__icon { display: grid; place-items: center; width: 36px; height: 36px; flex: none; border-radius: 9px; font: 800 0.72rem var(--font-sans); }
+.skill-card__name { font-weight: 600; font-size: 0.9rem; min-width: 0; overflow-wrap: anywhere; }
+.skill-card__level { margin-left: auto; font-size: 0.68rem; color: var(--muted); }

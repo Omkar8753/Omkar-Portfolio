@@ -1,0 +1,41 @@
+.navbar {
+  position: sticky; top: 0; z-index: 100; height: var(--nav-h);
+  background: rgb(15 23 42 / 0.82); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border);
+}
+[data-theme='light'] .navbar { background: rgb(241 245 249 / 0.85); }
+.navbar__inner { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.brand { display: flex; align-items: center; gap: 0.6rem; color: var(--text); font-weight: 700; min-width: 0; }
+.brand:hover { text-decoration: none; }
+.brand__logo {
+  display: grid; place-items: center; width: 38px; height: 38px; flex: none; border-radius: 10px;
+  background: rgb(var(--accent-rgb) / 0.14); color: var(--accent-text); font-weight: 800; letter-spacing: 0.02em;
+  border: 1px solid rgb(var(--accent-rgb) / 0.35);
+}
+.brand__name { display: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.navbar__actions { display: flex; align-items: center; gap: 0.5rem; }
+
+/* Mobile menu panel */
+.nav {
+  position: fixed; inset: var(--nav-h) 0 auto 0; max-height: calc(100dvh - var(--nav-h)); overflow-y: auto;
+  padding: 1rem var(--gutter) 1.5rem; display: grid; gap: 1rem;
+  background: var(--bg); border-bottom: 1px solid var(--border);
+  transform: translateY(-8px); opacity: 0; visibility: hidden; transition: opacity 0.2s, transform 0.2s, visibility 0.2s;
+}
+.nav.is-open { opacity: 1; transform: none; visibility: visible; }
+.nav__list { display: grid; gap: 0.25rem; }
+.nav__link { display: block; padding: 0.8rem 0.9rem; border-radius: 10px; color: var(--muted); font-weight: 600; }
+.nav__link:hover { color: var(--text); background: var(--surface); text-decoration: none; }
+.nav__link.is-active { color: var(--accent-text); background: rgb(var(--accent-rgb) / 0.1); }
+.nav__resume { justify-self: start; }
+
+.theme { position: relative; display: flex; gap: 0.5rem; }
+.theme__popover {
+  position: absolute; right: 0; top: calc(100% + 0.6rem); display: flex; gap: 0.6rem; padding: 0.7rem;
+  background: var(--surface); border: 1px solid var(--border-strong); border-radius: 12px; box-shadow: var(--shadow); z-index: 5;
+}
+.swatch { width: 28px; height: 28px; border-radius: 50%; border: 2px solid transparent; box-shadow: 0 0 0 1px var(--border-strong); }
+.swatch.is-active { border-color: var(--bg); box-shadow: 0 0 0 2px var(--text); }
+
+.scroll-progress { position: fixed; inset: 0 0 auto 0; height: 3px; z-index: 150; background: transparent; }
+.scroll-progress span { display: block; height: 100%; background: var(--accent); box-shadow: 0 0 10px rgb(var(--accent-rgb) / 0.7); }

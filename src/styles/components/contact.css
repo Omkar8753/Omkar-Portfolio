@@ -1,0 +1,20 @@
+.contact { display: grid; gap: 2rem; }
+.contact__info { display: grid; gap: 1.25rem; align-content: start; }
+.contact__list { display: grid; gap: 0.8rem; }
+.contact__list li { display: flex; align-items: flex-start; gap: 0.7rem; }
+.contact__list svg { color: var(--accent-text); flex: none; margin-top: 0.3em; }
+.contact__form { display: grid; gap: 1rem; padding: clamp(1.1rem, 0.8rem + 1.5vw, 1.75rem); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
+.contact__row { display: grid; gap: 1rem; }
+.contact__form .btn { justify-self: stretch; }
+
+.toasts { position: fixed; z-index: 400; left: 1rem; right: 1rem; bottom: 1rem; display: grid; gap: 0.6rem; pointer-events: none; justify-items: center; }
+.toast {
+  pointer-events: auto; display: flex; align-items: flex-start; gap: 0.7rem; width: min(100%, 420px); padding: 0.85rem 1rem;
+  background: var(--surface); border: 1px solid var(--border-strong); border-left-width: 4px; border-radius: 12px; box-shadow: var(--shadow); animation: toast-in 0.3s var(--ease);
+}
+.toast p { flex: 1; font-size: 0.92rem; }
+.toast > svg { flex: none; margin-top: 0.15rem; width: 20px; height: 20px; }
+.toast button { background: none; border: 0; color: var(--muted); padding: 0.2rem; display: grid; }
+.toast--success { border-left-color: var(--success); } .toast--success > svg { color: var(--success); }
+.toast--error { border-left-color: var(--danger); } .toast--error > svg { color: var(--danger); }
+.toast--info { border-left-color: var(--accent); } .toast--info > svg { color: var(--accent-text); }

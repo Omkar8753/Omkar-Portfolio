@@ -1,0 +1,27 @@
+.gh-profile { display: grid; gap: 1.25rem; padding: 1.25rem; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
+.gh-profile img { width: 72px; height: 72px; border-radius: 50%; border: 2px solid var(--accent); }
+.gh-profile__info { display: grid; gap: 0.2rem; color: var(--muted); }
+.gh-profile__info h3 { color: var(--text); font-size: var(--fs-lg); }
+.gh-counts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; margin: 0; text-align: center; }
+.gh-counts div { padding: 0.7rem 0.4rem; border-radius: 10px; background: var(--surface-2); border: 1px solid var(--border); }
+.gh-counts dt { color: var(--muted); font-size: 0.72rem; }
+.gh-counts dd { margin: 0; font-size: 1.4rem; font-weight: 800; color: var(--accent-text); }
+.langs { margin-top: 1.5rem; }
+.langs__bar { display: flex; height: 10px; border-radius: 999px; overflow: hidden; background: var(--surface); }
+.langs__legend { display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; margin-top: 0.7rem; font-size: var(--fs-sm); color: var(--muted); }
+.dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 0.25rem; }
+.langs__seg--0 { background: #06b6d4; } .langs__seg--1 { background: #8b5cf6; } .langs__seg--2 { background: #10b981; }
+.langs__seg--3 { background: #f59e0b; } .langs__seg--4 { background: #ec4899; }
+.repo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 1rem; margin-top: 1.5rem; }
+.repo-card {
+  display: grid; gap: 0.6rem; align-content: start; padding: 1.1rem; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); color: var(--text); transition: transform 0.2s var(--ease), border-color 0.2s, box-shadow 0.2s;
+}
+.repo-card:hover { text-decoration: none; transform: translateY(-3px); border-color: var(--accent); box-shadow: var(--glow); }
+.repo-card h3 { font-size: var(--fs-base); color: var(--accent-text); }
+.repo-card p { color: var(--muted); font-size: 0.9rem; }
+.repo-card__meta { display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; color: var(--muted); font-size: 0.8rem; }
+.repo-card__meta li { display: inline-flex; align-items: center; gap: 0.3rem; }
+.gh-more { margin-top: 1.5rem; }
+.skeleton--profile { height: 112px; }
+.skeleton--card { height: 130px; }

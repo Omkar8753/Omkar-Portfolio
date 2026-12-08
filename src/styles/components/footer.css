@@ -1,0 +1,8 @@
+.footer { border-top: 1px solid var(--border); padding-block: 2.5rem 5rem; background: rgb(0 0 0 / 0.12); }
+.footer__inner { display: grid; gap: 1.5rem; justify-items: center; text-align: center; }
+.footer__brand { display: flex; align-items: center; gap: 0.7rem; font-weight: 700; }
+.footer__nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem 1.25rem; }
+.footer__nav a { color: var(--muted); font-size: var(--fs-sm); }
+.footer__nav a:hover { color: var(--accent-text); }
+.footer__copy { color: var(--muted); font-size: var(--fs-sm); }
+.footer__top { margin-left: 0.5rem; white-space: nowrap; }
