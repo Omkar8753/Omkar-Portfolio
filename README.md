@@ -1,4 +1,4 @@
-# Omkarnath Jaiswal - Developer Portfolio
+# Omkar Portfolio
 
 React + Vite + plain CSS (CSS variables). All content lives in `src/data/`, so you edit data, not components.
 
